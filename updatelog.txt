@@ -1,8 +1,8 @@
 ﻿========================================================================
 LandSoft Building - Cập nhật hệ thống EuroWindow Holding
-Phiên bản: 3.9.34 | Ngày: 3/12/2026
+Phiên bản: 3.9.35 | Ngày: 9/12/2026
 ========================================================================
 
 [BẢN KIỂM THỬ KÊNH UAT (TEST TRƯỚC KHI DEPLOY PRD)]:
-1. CHG-033: Cap nhat bao cao cong no theo thang (doi ten cot 11 thanh 11. Thu truoc (CK), thay Meo thanh Huong dan, bo sung phan bo FIFO khau tru DK va ghi nhan thu truoc trong ky vao cot 9 Da thu)
+1. CHG-034: Bo sung Bao cao Ty le lap day theo ngay (Cu dan vs Khach thue, doi soat Dien-Nuoc-Xe-HD thue, Canh bao lech du lieu) va man hinh Cau hinh NLA & Lap day
 ========================================================================
