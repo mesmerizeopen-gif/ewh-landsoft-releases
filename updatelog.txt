@@ -1,8 +1,8 @@
 ﻿========================================================================
 LandSoft Building - Cập nhật hệ thống EuroWindow Holding
-Phiên bản: 3.9.35 | Ngày: 9/12/2026
+Phiên bản: 3.9.36 | Ngày: 10/12/2026
 ========================================================================
 
 [BẢN KIỂM THỬ KÊNH UAT (TEST TRƯỚC KHI DEPLOY PRD)]:
-1. CHG-034: Bo sung Bao cao Ty le lap day theo ngay (Cu dan vs Khach thue, doi soat Dien-Nuoc-Xe-HD thue, Canh bao lech du lieu) va man hinh Cau hinh NLA & Lap day
+1. CHG-034 (Hotfix): Sua loi FormatException khi doi Cap tong hop sang Theo Du an -> Khoi nha (ImageComboBoxItem 3 tham so), khoi phuc nut mui ten dropdown/date picker tren cac o loc, sua hien thi ky tu & va tu dong nap lai khi doi Cap tong hop
 ========================================================================
