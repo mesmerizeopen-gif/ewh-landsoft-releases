@@ -1,8 +1,8 @@
 ﻿========================================================================
 LandSoft Building - Cập nhật hệ thống EuroWindow Holding
-Phiên bản: 3.9.37 | Ngày: 10/12/2026
+Phiên bản: 3.9.38 | Ngày: 29/12/2026
 ========================================================================
 
 [BẢN KIỂM THỬ KÊNH UAT (TEST TRƯỚC KHI DEPLOY PRD)]:
-1. CHG-037: Khoa chuc nang lap Phieu khau tru khi khong co thu truoc (ThuTruoc <= 0) tren frmPayment (Receivables & AppVime), an cot Thuc thu trung (gridColumn14), khoa PTTT/Ngan hang (MaTKNH=NULL) & o Khach hang tra, chan KhauTru <= 0 va hoa don am ConNo <= 0, doi soat lai so du thu truoc truc tiep tu CSDL tai SaveData
+1. CHG-038: Dong bo CompanyCode (dbo.pt_Update) & hien thi so tien thu truoc, chan khau tru cheo CompanyCode, sua chon CompanyCode khi tao hoa don giu xe
 ========================================================================
