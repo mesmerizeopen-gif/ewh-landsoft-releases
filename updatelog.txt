@@ -1,8 +1,10 @@
 ﻿========================================================================
 LandSoft Building - Cập nhật hệ thống EuroWindow Holding
-Phiên bản: 3.9.35 | Ngày: 9/12/2026
+Phiên bản: 3.9.38 | Ngày: 29/12/2026
 ========================================================================
 
 [Nội dung nâng cấp & vá lỗi]:
-1. CHG-034: Bo sung Bao cao Ty le lap day theo ngay (Cu dan vs Khach thue, doi soat Dien-Nuoc-Xe-HD thue, Canh bao lech du lieu) va man hinh Cau hinh NLA & Lap day
+1. CHG-034 (Hotfix): Sua loi FormatException khi doi Cap tong hop sang Theo Du an -> Khoi nha (ImageComboBoxItem 3 tham so), khoi phuc nut mui ten dropdown/date picker tren cac o loc, sua hien thi ky tu & va tu dong nap lai khi doi Cap tong hop
+2. CHG-037: Khoa chuc nang lap Phieu khau tru khi khong co thu truoc (ThuTruoc <= 0) tren frmPayment (Receivables & AppVime), an cot Thuc thu trung (gridColumn14), khoa PTTT/Ngan hang (MaTKNH=NULL) & o Khach hang tra, chan KhauTru <= 0 va hoa don am ConNo <= 0, doi soat lai so du thu truoc truc tiep tu CSDL tai SaveData
+3. CHG-038: Dong bo CompanyCode (dbo.pt_Update) & hien thi so tien thu truoc, chan khau tru cheo CompanyCode, sua chon CompanyCode khi tao hoa don giu xe
 ========================================================================
