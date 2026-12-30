@@ -1,8 +1,8 @@
 ﻿========================================================================
 LandSoft Building - Cập nhật hệ thống EuroWindow Holding
-Phiên bản: 3.9.39 | Ngày: 30/12/2026
+Phiên bản: 3.9.40 | Ngày: 30/12/2026
 ========================================================================
 
 [BẢN KIỂM THỬ KÊNH UAT (TEST TRƯỚC KHI DEPLOY PRD)]:
-1. CHG-039: Sua loi font hien thi tieng Viet tren form Chuyen tien coc thi cong ve thu truoc (frmChuyenTienCocThiCong)
+1. CHG-040: Sua 4 loi mojibake tieng Viet bao cao cong no Receivables va chuan hoa du lieu lich su chuyen coc thi cong (chua dong bo SAP)
 ========================================================================
