@@ -1,8 +1,8 @@
 ﻿========================================================================
 LandSoft Building - Cập nhật hệ thống EuroWindow Holding
-Phiên bản: 3.9.38 | Ngày: 29/12/2026
+Phiên bản: 3.9.39 | Ngày: 30/12/2026
 ========================================================================
 
 [BẢN KIỂM THỬ KÊNH UAT (TEST TRƯỚC KHI DEPLOY PRD)]:
-1. CHG-038: Dong bo CompanyCode (dbo.pt_Update) & hien thi so tien thu truoc, chan khau tru cheo CompanyCode, sua chon CompanyCode khi tao hoa don giu xe
+1. CHG-039: Sua loi font hien thi tieng Viet tren form Chuyen tien coc thi cong ve thu truoc (frmChuyenTienCocThiCong)
 ========================================================================
